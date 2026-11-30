@@ -1,0 +1,5 @@
+COMO RODAR
+1. Execute o script sql/ultimo_dia.sql no MySQL (cria o banco ultimo_dia, tabelas e dados de teste).
+2. Abra a pasta no IntelliJ e carregue o Maven (Reload All Maven Projects).
+3. Execute school.sptech.main.TesteConexao -> deve imprimir "Conectado ao banco: ultimo_dia".
+4. Execute school.sptech.main.Main para abrir o menu.
